@@ -1,0 +1,68 @@
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="author" content="Chandler Pincock">
+    <link rel="stylesheet" href="styles/about-styles.css">
+    <title>Cyber Trail | About Me</title>
+</head>
+
+<body>
+    <div id="content">
+        <!-- Header -->
+
+        <div id="hero">
+            <div id="hero-box">
+                <img id="hero-img" src="images/hero-image.png" alt="Hero Image">
+            </div>
+            <section id="hero-msg">
+                <!-- <p>Welcome to the Page</p> -->
+                <p>Get to know more about me</p>
+                <p id="view-my-work">View My Work</p>
+            </section>
+        </div>
+
+        <main id="home-grid">
+            <section id="about-me">
+                <h1 id="bio-header">About Me</h1>
+                <section id="about-info">
+                    <p>Hi! My name is Chandler Pincock. I am a Computer Science student developing a strong interest in
+                        cybersecurity. I enjoy exploring how networks, systems, and applications can be secured, and I
+                        like
+                        working on projects that challenge my problem-solving skills.</p>
+
+                    <p>Outside of school, I enjoy sports, photography, and camping. I also love documenting my journey
+                        into
+                        cybersecurity, which is why I created this portfolio website — to show the projects, labs, and
+                        skills I am developing as I prepare for a future career in the field.</p>
+                </section>
+                <a class="resume-link" href="">Link to Resume</a>
+            </section>
+
+            <section id="bio-photo-section">
+                <img id="bio-photo" src="images/profile.jpg" alt="Bio photo">
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; <span id="currentyear"></span> Chandler Pincock</p>
+            <p><span id="lastModified"></span></p>
+
+            <script>
+                // Set the current year
+                const today = new Date();
+                document.querySelector("#currentyear").textContent = today.getFullYear();
+
+                // Set the last modified date
+                document.querySelector("#lastModified").textContent = `Last Modification: ${document.lastModified}`;
+            </script>
+        </footer>
+    </div>
+</body>
+
+</html>
