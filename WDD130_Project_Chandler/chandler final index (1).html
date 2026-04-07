@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Trail | Chandler Pincock</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 2L4 10V22C4 31 11.5 39 20 40C28.5 39 36 31 36 22V10L20 2Z" fill="#020617" stroke="#39bdf8" stroke-width="1.5"/>
+        <rect x="13" y="17" width="14" height="10" rx="1" stroke="#39bdf8" stroke-width="1.2" fill="none"/>
+        <circle cx="20" cy="22" r="2" fill="#39bdf8"/>
+        <path d="M17 17V15C17 13.3 18.3 12 20 12C21.7 12 23 13.3 23 15V17" stroke="#39bdf8" stroke-width="1.2" fill="none"/>
+        <circle cx="20" cy="8" r="1.5" fill="#0f172a"/>
+        <line x1="20" y1="9.5" x2="20" y2="12" stroke="#39bdf8" stroke-width="1"/>
+      </svg>
+      <span class="logo-text">Cyber<span class="accent">Trail</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">Secure</span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid-overlay"></div>
+    <div class="scanline"></div>
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="tag-bracket">[</span>
+        <span class="tag-text">Cybersecurity Portfolio</span>
+        <span class="tag-bracket">]</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line-fade" style="animation-delay:0.1s">Chandler</span>
+        <span class="line-fade" style="animation-delay:0.25s"><span class="accent-glow">Pincock</span></span>
+      </h1>
+      <p class="hero-subtitle line-fade" style="animation-delay:0.45s">
+        Computer Science student. Cybersecurity enthusiast.<br/>
+        Building skills one lab at a time.
+      </p>
+      <div class="hero-cta line-fade" style="animation-delay:0.65s">
+        <a href="projects.html" class="btn-primary">
+          <span>View My Work</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <a href="contact.html" class="btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hex-ring ring-1"></div>
+      <div class="hex-ring ring-2"></div>
+      <div class="hex-ring ring-3"></div>
+      <div class="shield-center">
+        <svg width="80" height="90" viewBox="0 0 40 40" fill="none">
+          <path d="M20 2L4 10V22C4 31 11.5 39 20 40C28.5 39 36 31 36 22V10L20 2Z" fill="#020617" stroke="#39bdf8" stroke-width="1.5"/>
+          <rect x="13" y="17" width="14" height="10" rx="1" stroke="#39bdf8" stroke-width="1.2" fill="none"/>
+          <circle cx="20" cy="22" r="2" fill="#39bdf8"/>
+          <path d="M17 17V15C17 13.3 18.3 12 20 12C21.7 12 23 13.3 23 15V17" stroke="#39bdf8" stroke-width="1.2" fill="none"/>
+        </svg>
+      </div>
+      <div class="floating-label l1">Python</div>
+      <div class="floating-label l2">Kali Linux</div>
+      <div class="floating-label l3">Networking</div>
+      <div class="floating-label l4">JavaScript</div>
+    </div>
+  </section>
+
+  <!-- QUICK STATS -->
+  <section class="stats-bar">
+    <div class="stat-item">
+      <span class="stat-num">3</span>
+      <span class="stat-label">Projects Completed</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num">4+</span>
+      <span class="stat-label">Languages & Tools</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num">CS</span>
+      <span class="stat-label">Student @ BYU-Idaho</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num">∞</span>
+      <span class="stat-label">Learning in Progress</span>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS PREVIEW -->
+  <section class="section projects-preview">
+    <div class="section-header">
+      <span class="section-tag">// featured work</span>
+      <h2 class="section-title">Recent Projects</h2>
+    </div>
+    <div class="project-cards">
+      <a href="projects.html" class="project-card">
+        <div class="card-icon">🔐</div>
+        <h3>Password Strength Checker</h3>
+        <p>JavaScript tool that evaluates password strength and provides security feedback.</p>
+        <span class="card-tag">JavaScript</span>
+        <span class="card-tag">Security</span>
+        <div class="card-arrow">→</div>
+      </a>
+      <a href="projects.html" class="project-card">
+        <div class="card-icon">🔒</div>
+        <h3>Basic Encryption Tool</h3>
+        <p>Python app that encrypts and decrypts messages using fundamental cryptography.</p>
+        <span class="card-tag">Python</span>
+        <span class="card-tag">Cryptography</span>
+        <div class="card-arrow">→</div>
+      </a>
+      <a href="projects.html" class="project-card">
+        <div class="card-icon">📡</div>
+        <h3>Network Scanner Lab</h3>
+        <p>Hands-on lab simulating network scans and vulnerability assessments.</p>
+        <span class="card-tag">Networking</span>
+        <span class="card-tag">Kali Linux</span>
+        <div class="card-arrow">→</div>
+      </a>
+    </div>
+    <div class="section-footer">
+      <a href="projects.html" class="btn-outline">View All Projects</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">Cyber<span class="accent">Trail</span></span>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">© 2026 Chandler Pincock</p>
+    </div>
+  </footer>
+
+</body>
+</html>
